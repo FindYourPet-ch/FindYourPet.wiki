@@ -1,18 +1,18 @@
 # Gestionnaire de projet et versions
-Github
+Github: [](https://github.com/)
 
 # Technologie
-Node js
+Node js: [](https://nodejs.org/en/)
 
 # Gestionnaire de paquet
-npm
+npm: [](https://www.npmjs.com/)
 
 # Framework
-Nest js
+Nest js: [](https://nestjs.com/)
 
 # Frontend
-Vue.js
+Vue.js: [https://fr.vuejs.org/](https://fr.vuejs.org/)
 
 #Testing
-Jest pour les tests unitaires et d'intégration
-Katalon recorder pour les tests systèmes
+Jest pour les tests unitaires et d'intégration: [](https://jestjs.io/)
+Katalon recorder pour les tests systèmes: [](https://www.katalon.com/katalon-recorder-ide/)
