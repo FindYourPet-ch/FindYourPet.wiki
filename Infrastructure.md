@@ -1,7 +1,7 @@
 # Infrastructure
 
 ## Infrastructure globale
-![Infra total](https://user-images.githubusercontent.com/61196626/141279482-1a36a489-123a-48b4-95b6-647fa6c889f7.png)
+![Infra total](https://user-images.githubusercontent.com/61196626/141279877-42e7c3b2-fc8a-4ac5-877c-7642d0000e7d.png)
 
 ## Infrastructure du serveur
 Sur cette image, les numéros affichés correspondent à des ports.
