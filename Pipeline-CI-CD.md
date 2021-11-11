@@ -1,5 +1,8 @@
 # CD
 
+## Déclenchement 
+À chaque push sur la branche _main_.
+
 Le workflow du déploiement continu est simple. 
 
 ![workflowCICD](https://user-images.githubusercontent.com/34660483/141260373-99289e65-c04c-4575-a5b1-ae2ac828841a.png)
