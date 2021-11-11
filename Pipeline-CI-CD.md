@@ -1,5 +1,6 @@
 # CD
-
+## Workflow
+.github/workflows/deoplyment.yml
 ## Déclenchement 
 À chaque push sur la branche _main_.
 
