@@ -6,4 +6,3 @@
 ## Infrastructure du serveur
 Sur cette image, les numéros affichés correspondent à des ports.
 ![Infra serveur](https://user-images.githubusercontent.com/61196626/141279556-8873bb47-0d18-4bdd-b3da-bebecb597dc9.png)
->Le protocole https n'est pas encore implémenté
