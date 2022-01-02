@@ -5,9 +5,9 @@ Cette page décrit les différentes conventions de nommage à adopter tout au lo
 Le code de l'application sera écrit et commenté en anglais.
 
 ### Packages
-Le package racine est nommé _TODO_
+Le package racine est nommé _src_ que ça soit pour le projet backend ou frontend
 Le nom des sous packages sont un mot en minuscule décrivant le plus précisément possible le rôle du package.
-> exemple: TODO
+> exemple: adverts, members
 
 ### Classes
 Les noms des classe sont en PascalCase. Pas d'acronyme sauf si l'acronyme est plus utilisé que le nom complet (URL, HTTP etc..).
