@@ -7,4 +7,5 @@
 * [Nommage](https://github.com/FindYourPet-ch/FindYourPet/wiki/Conventions-de-nommage)
 * [Maquettes](https://github.com/FindYourPet-ch/FindYourPet/wiki/Styles)
 * [Infrastructure](https://github.com/FindYourPet-ch/FindYourPet/wiki/Infrastructure)
+* [Pipeline](https://github.com/FindYourPet-ch/FindYourPet/wiki/Pipeline-CI-CD)
 
