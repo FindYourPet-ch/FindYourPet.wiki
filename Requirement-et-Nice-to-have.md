@@ -16,7 +16,7 @@
 | Filtrer par âge  | Done  |
 | Modifier son profil  | Done  |
 | Consulter et modifier ses annonces  | Done  |
-| Créer une annonce spécifique, ne nous appartenant pas  | Done |
+| Consulter une annonce spécifique, ne nous appartenant pas  | Done |
 
 # Nice to have
 
