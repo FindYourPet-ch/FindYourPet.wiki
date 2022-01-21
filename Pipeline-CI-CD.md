@@ -1,3 +1,7 @@
+# CI
+## Workflow
+.github/workflows/ci-backend.yml
+
 # CD
 ## Workflow
 .github/workflows/deoplyment.yml
