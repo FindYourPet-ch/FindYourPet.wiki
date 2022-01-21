@@ -1,1 +1,1 @@
-Welcome to the FindYourPet wiki!
+Bienvenue sur le wiki de FindYourPet.
