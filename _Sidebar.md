@@ -8,4 +8,6 @@
 * [Maquettes](https://github.com/FindYourPet-ch/FindYourPet/wiki/Styles)
 * [Infrastructure](https://github.com/FindYourPet-ch/FindYourPet/wiki/Infrastructure)
 * [Pipeline](https://github.com/FindYourPet-ch/FindYourPet/wiki/Pipeline-CI-CD)
+* [Backend](https://github.com/FindYourPet-ch/FindYourPet/wiki/Backend)
+* [Frontend](https://github.com/FindYourPet-ch/FindYourPet/wiki/Frontend)
 
