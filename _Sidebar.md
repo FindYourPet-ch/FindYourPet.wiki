@@ -3,3 +3,5 @@
 * [Maquettes](https://github.com/FindYourPet-ch/FindYourPet/wiki/Maquettes)
 
 ### Technique
+* [Maquettes](https://github.com/FindYourPet-ch/FindYourPet/wiki/Styles)
+
