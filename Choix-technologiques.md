@@ -9,7 +9,7 @@ version de référence(minimale): 14.17.6
 npm: [https://www.npmjs.com/](https://www.npmjs.com/)
 version de référence(minimale): 6.14.15
 
-# Framework
+# Backend
 Nest js: [https://nestjs.com/](https://nestjs.com/)
 version de référence(minimale): 8.0.0
 
