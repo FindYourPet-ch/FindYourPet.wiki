@@ -11,3 +11,5 @@ Nous avons deux services:
 * Sur le port 3000: l'accès à l'API pour récupérer comptes et annonces
 
 La gestion des redirections est effectuée automatiquement par un routeur Traefik.
+
+Tous les conteneurs sont automatiquement créés par le script <i>src/server/docker-compose.yml</i>.
