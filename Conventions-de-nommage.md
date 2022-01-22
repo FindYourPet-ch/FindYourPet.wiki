@@ -27,9 +27,6 @@ Le nom des variables est concis et en camelCase. Les variables désignées par d
 ### Constantes
 Les constantes sont en majuscules exclusivement. Les mots sont séparés par des '_'
 
-### Commentaires
-TODO
-
 ### Tests
 Le nom des méthodes de test respecte le format suivant: MethodName_StateUnderTest_ExpectedBehavior
 
