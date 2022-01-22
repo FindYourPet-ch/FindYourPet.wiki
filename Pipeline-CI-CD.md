@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/34660483/150645149-17c95763-1b65-42ca-be11-22c436033e80.png">
+</p>
+
 # CI
 ## Workflow
 .github/workflows/ci-backend.yml
@@ -14,9 +18,6 @@ Le workflow exécute les test end-to-end ainsi que les tests des services du bac
 À chaque push sur la branche _main_.
 
 Le workflow du déploiement continu fonctionne en deux parties:
-
-![workflowCICD](https://user-images.githubusercontent.com/34660483/141260373-99289e65-c04c-4575-a5b1-ae2ac828841a.png)
-
 
 * **Docker**
   * Connexion à DockerHub
