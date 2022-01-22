@@ -11,3 +11,10 @@
 * [Backend](https://github.com/FindYourPet-ch/FindYourPet/wiki/Backend)
 * [Frontend](https://github.com/FindYourPet-ch/FindYourPet/wiki/Frontend)
 
+### Environnement de développement
+* [Installation](https://github.com/FindYourPet-ch/FindYourPet/wiki/Installation)
+* [Utilisation](https://github.com/FindYourPet-ch/FindYourPet/wiki/Utilisation)
+
+### Autre
+* [Contribution](https://github.com/FindYourPet-ch/FindYourPet/wiki/Contribution)
+* [License](https://github.com/FindYourPet-ch/FindYourPet/wiki/License)
