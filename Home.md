@@ -6,7 +6,7 @@
 # Bienvenue sur le wiki de FindYourPet.
 
 ## But du projet
-Ce projet a été développé dans le cadre du projet de groupe 2021-2022 à la [HEIG-VD](https://heig-vd.ch/)
+Ce projet a été développé dans le cadre du projet de groupe 2021-2022 à la [HEIG-VD](https://heig-vd.ch/).
 Il consiste en la réalisation d'un site d'annonces d'animaux de compagnies qui centraliserait toutes les recherches et demandes de ce type. 
 
 Dans un premier temps, ce site vise uniquement un audience Suisse.
