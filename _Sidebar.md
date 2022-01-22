@@ -5,7 +5,7 @@
 ### Technique
 * [Technologies](https://github.com/FindYourPet-ch/FindYourPet/wiki/Choix-technologiques)
 * [Nommage](https://github.com/FindYourPet-ch/FindYourPet/wiki/Conventions-de-nommage)
-* [Maquettes](https://github.com/FindYourPet-ch/FindYourPet/wiki/Styles)
+* [Styles](https://github.com/FindYourPet-ch/FindYourPet/wiki/Styles)
 * [Infrastructure](https://github.com/FindYourPet-ch/FindYourPet/wiki/Infrastructure)
 * [Pipeline](https://github.com/FindYourPet-ch/FindYourPet/wiki/Pipeline-CI-CD)
 * [Backend](https://github.com/FindYourPet-ch/FindYourPet/wiki/Backend)
