@@ -49,3 +49,10 @@ L'équipe findyourpet utilise un google drive pour le partage de tout ce qui n'e
 
 Pour avoir accès au Google Drive, merci de contacter contact@findyourpet.ch.
 
+# Support
+
+En cas de problème, contacter : contact@findyourpet.ch
+
+Si votre demande fait allusion à une nouvelle fonctionnalité, une erreur dans le code, un bug ou tout autre demande relative au code, 
+il est toujours possible de contribuer d'ouvrir une nouvelle issue et de [contribuer](https://github.com/FindYourPet-ch/FindYourPet/wiki/Contribution) au projet.
+
