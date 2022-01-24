@@ -1,4 +1,30 @@
-TODO Compléter
+# API
+
+NestJS est le framework backend que nous utilisons pour l'API de FindYourPet.
+
+L'API permet l'accès aux différentes ressources avec une sécurité. Nous avons protéger certaines ressources et routes afin de permettre l'accès uniquement à qui de droit.
+
+## Swagger
+La documentation des routes est disponible au format [Swagger](https://api.findyourpet.ch/api).
+
+Chaque route est documentée autant pour le contenu à envoyer que pour les réponses.
+
+## JWT Token
+Afin de garantir la sécurité de nos ressources, nous utilisons un token JWT. Lorsqu'un utilisateur se connecte, il reçoit son token et doit l'envoyer en Bearer afin que le serveur puisse l'authentifier. 
+
+Le JWT contient l'email et l'id de l'utilisateur. 
+
+## Gestion des droits
+
+### Utilisateurs non authentifiés
+
+Ces utilisateurs sont limités dans l'accès aux routes de l'API. Une partie des données leur est également cachée, tel que les informations de contacts d'un membre, lorsqu'il récupère une annonce.
+
+### Utilisateurs authentifiés
+
+Les utilisateurs authentifiés ont des droits en fonction de l'appartenance d'une ressource. Par exemple, une annonce peut être modifier uniquement par le membre qui l'a crée, ou par l'administrateur. 
+
+
 
 # Base de données
 
@@ -6,12 +32,13 @@ PostgreSQL est le moteur de base de données que nous utilisons pour FindYourPet
 
 Cependant, comme nous souhaitons stocker des géopoints dans notre base de données, nous avons utilisé [PostGis](https://postgis.net/), une extension de PostgreSQL.
 
-Nous avons aouté typeORM à notre backend, c'est lui qui va se charger de créer automatiquement les entités.
+Nous avons aouté TypeORM à notre backend, c'est lui qui va se charger de créer automatiquement les entités.
 
 ## Modèle relationnel  
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/34660483/150647837-d97d9923-1d04-4ae3-b420-642f3f46dc4f.png">
+
+<img src="https://user-images.githubusercontent.com/61196479/150765538-65be6667-9692-464d-88cd-93af02252504.png">
 </p>
 
 Seules les entités suivantes font partie de la "logique métier":
@@ -47,14 +74,21 @@ services:
     volumes:
     - ./data/postgres:/docker-entrypoint-initdb.d
     networks:
-    - postgres
+    - backend
 
 networks:
-  postgres:
+  backend:
     driver: bridge
 ```
 
-> Les fichier .env se situe sur le serveur.
+> Les fichier .env se situe sur le serveur. Il contient les clés suivantes : \
+POSTGRES_HOST={host}\
+POSTGRES_PORT={post}\
+POSTGRES_USER={user}\
+POSTGRES_PASSWORD={password}\
+APP_DB_USER={db_user}\
+APP_DB_PASS={db_password}\
+APP_DB_NAME={db_name}
 
 Dans le dossier du volume que nous montons, nous avons le script suivant qui sera automatiquement exécuté:
 
