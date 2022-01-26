@@ -55,10 +55,10 @@ VUE_APP_I18N_FALLBACK_LOCALE=fr
 
 
 #### .env de la base de donnée
-Le .env de la base de données étant sensible certains champs ne seront pas indiqué.
+Le .env de la base de données étant sensible, certains champs ne seront pas indiqués.
 Si vous souhaitez les obtenir, contactez-nous via l'adresse email: contact@findyourpet.ch
 
-Contenu censuré:
+Contenu sensuré:
 ```
 POSTGRES_HOST=localhost
 POSTGRES_PORT=5432
@@ -67,9 +67,11 @@ PGADMIN_PORT=8081
 POSTGRES_USER=<user>
 POSTGRES_PASSWORD=<password>
 
-APP_DB_USER=<username>
-APP_DB_PASS=<password>
+APP_DB_USER=findyourpet
+APP_DB_PASS=findyourpet
 APP_DB_NAME=findyourpet_db
+
+APP_DB_NAME_TEST=findyourpet_db_test
 
 PGADMIN_DEFAULT_EMAIL=<exemple@exemple.ch>
 PGADMIN_DEFAULT_PASSWORD=<password>
