@@ -18,7 +18,7 @@ Dans un premier temps, ce site vise uniquement un audience Suisse.
 Le site est accessible à l'adresse suivante: [findyoupet.ch](https://findyourpet.ch/)
 
 ## La présentation du projet
-TODO insérer le lien youtube
+Cette [vidéo](https://www.youtube.com/watch?v=_MVJpF8jIhM&ab_channel=FindYourPet) vous présente le concept de FindYourPet. 
 
 # Organisation des ressources
 
